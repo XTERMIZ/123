@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>SearchSpace — Search the web</title>
+  <meta name="description" content="A clean, fast starting point for searching the web.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="SearchSpace home"><span class="brand-mark">S</span><span>Search<span class="brand-light">Space</span></span></a>
+    <span class="top-note"><i></i> YOUR GATEWAY TO THE WEB</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="spark">✦</span> THE WEB, WITH ROOM TO EXPLORE</div>
+      <h1>Find what<br><em>moves you.</em></h1>
+      <p class="intro">One simple place to start your next discovery.</p>
+      <form id="searchForm" class="searchbox">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <input id="query" type="search" placeholder="Search anything on the web..." autocomplete="off" required>
+        <button type="submit">Search <span>↗</span></button>
+      </form>
+      <div class="search-options">
+        <span>SEARCH WITH</span>
+        <button class="engine active" type="button" data-engine="google">Google</button>
+        <button class="engine" type="button" data-engine="bing">Bing</button>
+        <button class="engine" type="button" data-engine="duck">DuckDuckGo</button>
+      </div>
+      <div class="quick-label">POPULAR STARTING POINTS</div>
+      <div class="quick-links">
+        <button data-query="Technology news"> <span>⌘</span> Technology</button>
+        <button data-query="Learn programming"> <span>⌁</span> Programming</button>
+        <button data-query="World history"> <span>◷</span> History</button>
+        <button data-query="Science discoveries"> <span>✧</span> Science</button>
+      </div>
+    </section>
+    <section class="below">
+      <div><div class="mini-icon">↗</div><b>Go anywhere</b><p>Search the open web and open results in your browser.</p></div>
+      <div><div class="mini-icon">⌕</div><b>Your choice</b><p>Choose Google, Bing, or DuckDuckGo for each search.</p></div>
+      <div><div class="mini-icon">✦</div><b>Stay focused</b><p>A calm, uncluttered starting page for discovery.</p></div>
+    </section>
+  </main>
+  <footer><span>SEARCHSPACE</span><span>INDEPENDENT SEARCH LAUNCHER · NOT AFFILIATED WITH GOOGLE</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
